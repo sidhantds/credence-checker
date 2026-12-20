@@ -1,0 +1,1 @@
+{"name":"credence-checker","type":"module","private":true,"license":"MIT","scripts":{"test":"node --test"}}
